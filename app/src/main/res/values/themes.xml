@@ -1,0 +1,3 @@
+<resources>
+    <style name="Theme.PhoneOptimizer" parent="Theme.AppCompat.Light.NoActionBar" />
+</resources>
